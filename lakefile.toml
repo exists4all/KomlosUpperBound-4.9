@@ -1,0 +1,12 @@
+name = "komlosupperbound-4_9"
+version = "0.1.0"
+defaultTargets = ["Main"]
+
+[[lean_lib]]
+name = "Main"
+globs = ["Main.*"]
+
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4.git"
+rev = "63c57fbdb06f041b4eb152576735dbbc4c31ce96"
