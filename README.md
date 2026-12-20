@@ -1,11 +1,13 @@
 # Universal Komlós Discrepancy Bound ($C = 4.993405$)
 
+[![Lean CI](https://github.com/exists4all/KomlosUpperBound-4.9/actions/workflows/lean.yml/badge.svg)](https://github.com/exists4all/KomlosUpperBound-4.9/actions/workflows/lean.yml)
+
 Lean 4 formalization of a self-contained proof of a universal Komlós discrepancy bound with constant
 $$C = \frac{998681}{200000} = 4.993405.$$
 
 ## Abstract
 
-For every $d, n \in \mathbb{N}$, every $K > 0$, and every real matrix $A \in \mathbb{R}^{d \times n}$ whose columns have Euclidean norm at most $K$, there exists a signing $\varepsilon \in \{-1, +1\}^n$ such that $\|A\varepsilon\|_\infty < C K$. In particular, every nonzero real matrix satisfies $\mathrm{disc}(A) < 4.993405\, K(A)$.
+For every $d, n \in \mathbb{N}$, every $K > 0$, and every real matrix $A \in \mathbb{R}^{d \times n}$ whose columns have Euclidean norm at most $K$, there exists a signing $\varepsilon \in \lbrace -1, +1 \rbrace^n$ such that $\lVert A\varepsilon \rVert_\infty < C K$. In particular, every nonzero real matrix satisfies $\mathrm{disc}(A) < 4.993405 K(A)$.
 
 The argument combines a support-functional sign-recovery theorem for finite ensembles of centrally symmetric convex bodies, a mass-preserving transformation on log-concave densities analyzed via finite differences, a product-cosine initialization reduced to a Gaussian scale mixture, and exact interval-arithmetic scalar bounds over a fixed $160 \times 240$ rational profile.
 
